@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gorillaz Top Trumps</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black">
+    <header class="bg-red-600">
+        <h1 class="text-5xl text-center">
+            Gorillaz Top Trumps!
+        </h1>
+    </header>
+    <div class="flex justify-center">
+        <div class="flex-row flex m-10">
+            <h1 class="text-white text-2xl m-6">player 1</h1>
+            <div class="bg-stone-100 w-80 h-100 justify-center">
+                <img src="/static/2D.png" alt="" class="h-40 w-40 items-center" id="player1-img">
+                <h3 id="player1-name"></h3>
+                <p id="player1-power"></p>
+                <p id="player1-intelligence"></p>
+                <p id="player1-chaos"></p>
+                <p id="player1-influence"></p>
+                <p id="player1-coolness"></p>
+                <p id="player1-weirdness"></p>
+            </div>
+        </div>
+
+        <div class="flex-row flex m-10">
+            <div class="bg-stone-100 w-80 h-100 justify-center">
+                <img src="/static/2D.png" alt="" class="h-40 w-40 items-center" id="player2-img">
+                <h3 id="player2-name"></h3>
+                <p id="player2-power"></p>
+                <p id="player2-intelligence"></p>
+                <p id="player2-chaos"></p>
+                <p id="player2-influence"></p>
+                <p id="player2-coolness"></p>
+                <p id="player2-weirdness"></p>
+            </div>
+            <h1 class="text-white text-2xl m-6">player 2</h1>
+        </div>
+
+    </div>
+    <div class="flex justify-center">
+        <button id="generate-btn" class="bg-red-600 text-white w-30 text-2xl rounded-xl">
+            Draw!
+        </button>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>
